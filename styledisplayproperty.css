@@ -1,0 +1,21 @@
+div{
+    background-color: red;
+    width: 100px;
+    height:100px;
+    margin:25px;
+    padding:25px;
+    display:inline-block;
+}
+
+#box2{
+    display:none;
+
+}
+
+#box1{
+    background-color:rgba(0,0,255,0.11)
+}
+
+#box3{
+    background-color:rgba(0,0,255,0.5) ;
+}

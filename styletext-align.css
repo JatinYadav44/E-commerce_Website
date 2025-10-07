@@ -1,0 +1,29 @@
+#one{
+    text-align:right;
+    font-family:arial;
+    line-height:20px;
+    text-transform:uppercase;
+}
+
+#two{
+    font-family:monospace;
+}
+
+h1{
+    text-align:center;
+    text-decoration:underline;
+    font-size:38px;
+}
+
+a{
+    text-decoration:none;
+}
+
+h2{
+    font-weight:lighter;
+    font-size:45px ;
+}
+
+h3{
+    font-weight:bold;
+}

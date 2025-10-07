@@ -1,0 +1,32 @@
+h1{
+    height: 100px;
+    width:300px;
+    /*border-width:30px;
+    border-style:solid;
+    border-color:red;*/
+    border:30px solid red;
+    background-color:aquamarine;
+    text-align:center;
+}
+
+
+p{
+    
+    height:220px;
+    width:240px;
+    border:5px dashed black;
+    background-color:pink;
+    
+}
+
+div{
+    height:95px;
+    width:80px;
+    border:5px solid brown;
+    border-radius:20px;
+    background-color: antiquewhite;
+    padding:30px 45px 50px 20px;
+    margin:10px 30px 60px 45px;
+
+}
+     
